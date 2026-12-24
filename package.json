@@ -1,0 +1,43 @@
+{
+  "name": "dsh-restart-center",
+  "version": "0.1.0",
+  "description": "One-click DeepSeek Harness desktop restart with confirmation, automatic relaunch, window placement restore, and a success notice.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "dsh": ">=0.3.0-rc.4 <0.4.0"
+  },
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./client.js": "./client.js",
+    "./icon": "./icon.svg",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-slots"
+      ],
+      "platform": "web"
+    }
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "lib",
+    "icon.svg",
+    "locale/*.json",
+    "README.md"
+  ],
+  "icon": "./icon.svg",
+  "license": "MIT"
+}

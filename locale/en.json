@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Restart center",
+    "description": "Restarts the DeepSeek Harness desktop app from the sidebar after confirmation, restores the window position and size, then shows a success notice when the app reopens."
+  }
+}

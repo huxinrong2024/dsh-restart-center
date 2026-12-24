@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "重启中心",
+    "description": "从侧边栏确认后重启 DeepSeek Harness 桌面应用，恢复窗口的位置与大小，重新打开后显示成功提示。"
+  }
+}
