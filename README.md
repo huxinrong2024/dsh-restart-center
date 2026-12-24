@@ -2,6 +2,35 @@
 
 给 DeepSeek Harness 桌面版加一个「一键重启」入口。它只负责重启当前桌面应用，并让新窗口回到重启前的位置和大小；不会重启电脑，也不会动你的会话和项目文件。
 
+## 安装
+
+需要 **Windows 桌面版 DeepSeek Harness 0.3.x**。任选下面一种方式即可，装完后按钮出现在左侧栏最底部、设置齿轮旁。
+
+### 方式一：在 DSH 里粘贴安装包地址（推荐）
+
+1. 复制这个地址：`https://github.com/huxinrong2024/dsh-restart-center/releases/latest/download/dsh-restart-center.tgz`
+2. 打开 DSH 左侧的「插件」→ 右上角「添加插件」。
+3. 粘贴地址，点「安装」；完成后点「立即启用」。
+4. 回到主界面。如果按钮没有立刻出现，关闭并重新打开 DSH 一次。
+
+> 这个方式需要本机能访问 GitHub。若下载超时或失败，用方式二。
+
+### 方式二：下载 ZIP，从本地文件夹安装
+
+1. 下载 [dsh-restart-center.zip](https://github.com/huxinrong2024/dsh-restart-center/releases/latest/download/dsh-restart-center.zip) 并解压。
+2. DSH →「插件」→「添加插件」→「安装第三方插件」。
+3. 粘贴解压后文件夹的**绝对路径**（里面能看到 `package.json`），例如 `C:\Users\你\Downloads\dsh-restart-center`。
+4. 点「安装」，完成后点「立即启用」。
+
+### 方式三：从 GitHub 仓库地址安装
+
+在「添加插件」里粘贴仓库地址 `https://github.com/huxinrong2024/dsh-restart-center`，按提示安装并启用。同样需要本机能访问 GitHub。
+
+### 更新与卸载
+
+- 在「插件」页打开 `dsh-restart-center`，卸载后重新安装即可更新。
+- 卸载只移除插件；重启日志和记录保留在 `~/.dsh/restart-center/plugin-v1/`，可以自己删。
+
 ## 怎么用
 
 | 步骤 | 界面 |
